@@ -2,12 +2,12 @@
 
 ### Python Backend & Applied AI Engineer
 
-**I build production APIs, AI agents and RAG systems** — with FastAPI, LangGraph, PostgreSQL, Docker and CI/CD.  
+**I build production APIs, AI agents and RAG systems** — with FastAPI, LangGraph, PostgreSQL, Docker and CI/CD.
 📍 Viña del Mar, Chile &nbsp;·&nbsp; 🌐 Open to remote roles worldwide
 
 &nbsp;
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-seven-dusky-80.vercel.app)
+[![DocuSeguro](https://img.shields.io/badge/DocuSeguro-Live_Product-22C55E?style=for-the-badge&logoColor=white)](https://docuseguro.cl)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bastian-altamirano)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:bast-1996@hotmail.com)
 
@@ -40,50 +40,56 @@
 
 ## 🚀 Featured Projects
 
+### 🔒 [DocuSeguro](https://docuseguro.cl) — Privacy-first Document AI &nbsp;·&nbsp; **[Live Product ↗](https://docuseguro.cl)**
+Full-stack SaaS in production. Ask questions about contracts, invoices and reports in plain language — **PII (RUT / email / phone) is stripped before reaching the LLM**, so sensitive data never leaves your organization unmasked. Multi-tenant with **JWT + RBAC** (Owner / Admin / Editor / Read-only), per-document access control, **activity log** exportable to Excel / Word / PDF, and encrypted storage with real deletion. Supports PDF and DOCX. Multi-provider LLM (Groq · Anthropic · OpenAI) with SSE streaming and explainable citations. Built with Chilean **Ley 21.719** data-protection compliance in mind. Currently serving real users in beta.
+`FastAPI` `Next.js 14` `PostgreSQL` `ChromaDB` `spaCy` `Groq` `Anthropic` `OpenAI` `Docker` `Vercel` `Railway`
+
+---
+
 ### 🧭 [TalentTrust AI](https://github.com/Arcan17/talenttrust-ai) — AI Recruiting Copilot
-Turns a **CV + a job vacancy** into a verifiable, explainable **candidate dossier**: a **deterministic 0–100 fit score** with a six-factor breakdown (the **LLM only explains the number, never sets it**, so scores stay reproducible), evidence-based skills, neutral inconsistencies, suggested interview questions, a **fairness guard** that excludes sensitive attributes from scoring, a **human-recorded final decision** (non-binding AI recommendation), and **PDF export**. Multi-tenant (JWT + RBAC), immutable audit log, on-demand delete + TTL. Full-stack **Next.js** dashboard; built spec-driven; **deterministic offline tests — no paid LLM calls in CI**.  
+Turns a **CV + a job vacancy** into a verifiable, explainable **candidate dossier**: a **deterministic 0–100 fit score** with a six-factor breakdown (the **LLM only explains the number, never sets it**, so scores stay reproducible), evidence-based skills, neutral inconsistencies, suggested interview questions, a **fairness guard** that excludes sensitive attributes from scoring, a **human-recorded final decision** (non-binding AI recommendation), and **PDF export**. Multi-tenant (JWT + RBAC), immutable audit log, on-demand delete + TTL. Full-stack **Next.js** dashboard; built spec-driven; **deterministic offline tests — no paid LLM calls in CI**.
 `FastAPI` `pgvector` `SQLAlchemy 2.0` `Next.js` `TypeScript` `ReportLab` `Docker` `CI/CD` — **97 tests**
 
 ---
 
 ### 🎯 [JobOps AI](https://github.com/Arcan17/jobops-ai) — AI-powered Job-Search CRM
-Paste a job → get a **defensible hybrid fit score** (deterministic weighted components + **pgvector** embeddings; the LLM only *explains* the result, **never sets the number**, so scores stay reproducible) → generate recruiter outreach, track applications on a status board, and run a **rule-based recruiter safety check** that flags scam signals. Full-stack with a **Next.js** dashboard; built spec-driven; **deterministic offline tests — no paid LLM calls in CI**.  
+Paste a job → get a **defensible hybrid fit score** (deterministic weighted components + **pgvector** embeddings; the LLM only *explains* the result, **never sets the number**, so scores stay reproducible) → generate recruiter outreach, track applications on a status board, and run a **rule-based recruiter safety check** that flags scam signals. Full-stack with a **Next.js** dashboard; built spec-driven; **deterministic offline tests — no paid LLM calls in CI**.
 `FastAPI` `pgvector` `SQLAlchemy 2.0` `Next.js` `TypeScript` `Docker` `CI/CD` — **35 tests**
 
 ---
 
 ### 🎟️ [AgentDesk AI](https://github.com/Arcan17/agentdesk-ai)
-Human-in-the-loop AI **SupportOps** platform. A **LangGraph** workflow (classifier → retriever → draft → critic → decision) drafts support replies grounded in a **pgvector** knowledge base; operators **approve / edit / reject** and low-confidence cases auto-escalate. Multi-tenant (JWT + RBAC), audit log, metrics, **HMAC-signed webhooks** with bounded Celery retries, and a Next.js dashboard. Built spec-driven; **deterministic offline tests — no paid LLM calls in CI**.  
+Human-in-the-loop AI **SupportOps** platform. A **LangGraph** workflow (classifier → retriever → draft → critic → decision) drafts support replies grounded in a **pgvector** knowledge base; operators **approve / edit / reject** and low-confidence cases auto-escalate. Multi-tenant (JWT + RBAC), audit log, metrics, **HMAC-signed webhooks** with bounded Celery retries, and a Next.js dashboard. Built spec-driven; **deterministic offline tests — no paid LLM calls in CI**.
 `FastAPI` `LangGraph` `pgvector` `Celery` `Redis` `Next.js` `Docker` `CI/CD` — **42 tests**
 
 ---
 
 ### 🤖 [AgentForge](https://github.com/Arcan17/agentforge)
-Production multi-agent research pipeline with **LangGraph** and **FastAPI**. 5-node pipeline (Planner → Researcher → Analyst → Critic → Writer), human-in-the-loop approval, real-time SSE streaming, cost tracking and a Next.js dashboard.  
+Production multi-agent research pipeline with **LangGraph** and **FastAPI**. 5-node pipeline (Planner → Researcher → Analyst → Critic → Writer), human-in-the-loop approval, real-time SSE streaming, cost tracking and a Next.js dashboard.
 `LangGraph` `FastAPI` `Celery` `Redis` `PostgreSQL` `Docker` — **123 tests**
 
 ---
 
-### 🔒 [PrivRAG](https://github.com/Arcan17/privrag) &nbsp;·&nbsp; **[Live Demo ↗](https://privrag-production.up.railway.app/docs)**
-Privacy-preserving RAG API for enterprise documents. Strips PII (RUT/email/phone) before it reaches the LLM. SHA256 cache (30–45% hit rate), cosine threshold filtering, 61 automated tests.  
-`FastAPI` `ChromaDB` `PostgreSQL` `fastembed` `spaCy` `Railway`
+### 🏛️ [legal-launch-review](https://github.com/Arcan17/legal-launch-review) — Claude Code Skill
+Published **Claude Code skill** that audits AI/SaaS apps for legal and privacy risks before going live in Chile — checks PDPA (Ley 21.719) compliance, Terms of Service gaps, liability exposure, and data-retention obligations. Open-source and installable in any Claude Code project.
+`Claude Code` `Skill` `Privacy` `Legal` `Chile`
 
 ---
 
 ### ⚙️ [IntegrationOps](https://github.com/Arcan17/integrationops)
-Backend platform for data ingestion, async job processing, HMAC-signed webhooks and operational audit trails. JWT auth + RBAC (admin/operator/viewer), Celery/Redis workers, Next.js dashboard.  
+Backend platform for data ingestion, async job processing, HMAC-signed webhooks and operational audit trails. JWT auth + RBAC (admin/operator/viewer), Celery/Redis workers, Next.js dashboard.
 `FastAPI` `Celery` `Redis` `PostgreSQL` `Docker` `CI/CD` — **100+ tests**
 
 ---
 
 ### 🏠 [Real Estate ETL Pipeline](https://github.com/Arcan17/real-estate-etl) &nbsp;·&nbsp; **[Live Demo ↗](https://real-estate-etl-production.up.railway.app)**
-End-to-end ETL for Chilean property listings. Scraping with anti-bot fingerprinting, Polars transforms, DuckDB analytics, FastAPI REST layer and Streamlit dashboard with Excel export.  
+End-to-end ETL for Chilean property listings. Scraping with anti-bot fingerprinting, Polars transforms, DuckDB analytics, FastAPI REST layer and Streamlit dashboard with Excel export.
 `Python` `Scrapling` `Polars` `DuckDB` `FastAPI` `Streamlit` `Docker`
 
 ---
 
 ### 🔔 [Crypto Whale Tracker](https://github.com/Arcan17/crypto-whale-tracker)
-Real-time Ethereum on-chain intelligence pipeline. Streams pending transactions via WebSocket, detects whale movements, labels known exchange/DeFi wallets and sends instant Telegram alerts.  
+Real-time Ethereum on-chain intelligence pipeline. Streams pending transactions via WebSocket, detects whale movements, labels known exchange/DeFi wallets and sends instant Telegram alerts.
 `Python` `Web3.py` `FastAPI` `PostgreSQL` `asyncio` `Docker` — **30 tests**
 
 ---
@@ -91,8 +97,8 @@ Real-time Ethereum on-chain intelligence pipeline. Streams pending transactions 
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Arcan17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arcan17&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Arcan17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arcan17&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 </p>
 
 ---
