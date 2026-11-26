@@ -7,6 +7,7 @@
 
 &nbsp;
 
+[![AI Company OS](https://img.shields.io/badge/AI_Company_OS-Case_Study-6366F1?style=for-the-badge&logoColor=white)](https://arcan17.github.io/ai-company-os-showcase/)
 [![DocuSeguro](https://img.shields.io/badge/DocuSeguro-Live_Product-22C55E?style=for-the-badge&logoColor=white)](https://docuseguro.cl)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bastian-altamirano)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:bast-1996@hotmail.com)
@@ -39,6 +40,14 @@
 ---
 
 ## 🚀 Featured Projects
+
+### 🧩 [AI Company OS](https://github.com/Arcan17/ai-company-os-showcase) — Teams of AI agents with human approval &nbsp;·&nbsp; **[Case study ↗](https://arcan17.github.io/ai-company-os-showcase/)**
+<p align="center"><img src="https://raw.githubusercontent.com/Arcan17/ai-company-os-showcase/main/docs/media/demo.gif" alt="AI Company OS demo: pending decision, approval, traceability and a forbidden order blocked by the engine" width="720" /></p>
+
+Multi-tenant platform where each company gets a team of AI *roles* with **real permissions**: a decision only the owner can take, a **full audit trail** of every tool call, and a closed tool catalog — so what is forbidden (buying, messaging customers) simply doesn't exist for the agents. A local LLM can *propose* a plan; **the rules engine validates it** and nothing runs without a human confirming. Built spec-driven and **proven, not promised**: a cross-tenant isolation matrix generated from the live OpenAPI, a static tenancy audit, and a real engine race condition root-caused (reproduced 8/8 without a browser), fixed with an atomic transition and pinned with deterministic tests. Honest about its limits: local prototype, simulated WhatsApp/email, fictitious data.
+`FastAPI` `SQLAlchemy` `React` `TypeScript` `Playwright` `Ollama` `Docker` `Podman` — **926 tests · 198 security mutations · 32 browser E2E**
+
+---
 
 ### 🔒 [DocuSeguro](https://docuseguro.cl) — Privacy-first Document AI &nbsp;·&nbsp; **[Live Product ↗](https://docuseguro.cl)**
 Full-stack SaaS in production. Ask questions about contracts, invoices and reports in plain language — **PII (RUT / email / phone) is stripped before reaching the LLM**, so sensitive data never leaves your organization unmasked. Multi-tenant with **JWT + RBAC** (Owner / Admin / Editor / Read-only), per-document access control, **activity log** exportable to Excel / Word / PDF, and encrypted storage with real deletion. Supports PDF and DOCX. Multi-provider LLM (Groq · Anthropic · OpenAI) with SSE streaming and explainable citations. Built with Chilean **Ley 21.719** data-protection compliance in mind. Currently serving real users in beta.
