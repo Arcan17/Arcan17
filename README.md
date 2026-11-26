@@ -49,6 +49,12 @@ Multi-tenant platform where each company gets a team of AI *roles* with **real p
 
 ---
 
+### 🛡️ [EvalGate](https://github.com/Arcan17/evalgate) — Regression gate for AI agents &nbsp;·&nbsp; **[New ↗](https://github.com/Arcan17/evalgate)**
+Small, deterministic-first harness that **evaluates AI agents and fails CI when they get worse**. Behaviour is described as YAML cases (expected answers, tools that must or must not be called, step/cost/latency limits), agents connect through thin adapters (Python function, HTTP, command), and every run is compared with a **versioned baseline** with per-case fingerprints. A critical case leaving `pass`, or a pass-rate/cost/latency regression past a threshold, makes the gate exit non-zero. Honest by design: a run with no usable data is reported as **`NOT MEASURED`** with its own exit code (never as success) and can never become a baseline. Optional LLM judge is off by default and clearly labelled. Verified, not promised: 40 mutation checks (each breaks one property and a test must notice), README figures checked against their source in CI, and a documented real regression ("refunds without approval") caught by the gate.
+`Python` `PyYAML` `jsonschema` `pytest` `GitHub Actions` `Spec Kit` — **171 tests · 40 mutation checks**
+
+---
+
 ### 🔒 [DocuSeguro](https://docuseguro.cl) — Privacy-first Document AI &nbsp;·&nbsp; **[Live Product ↗](https://docuseguro.cl)**
 Full-stack SaaS in production. Ask questions about contracts, invoices and reports in plain language — **PII (RUT / email / phone) is stripped before reaching the LLM**, so sensitive data never leaves your organization unmasked. Multi-tenant with **JWT + RBAC** (Owner / Admin / Editor / Read-only), per-document access control, **activity log** exportable to Excel / Word / PDF, and encrypted storage with real deletion. Supports PDF and DOCX. Multi-provider LLM (Groq · Anthropic · OpenAI) with SSE streaming and explainable citations. Built with Chilean **Ley 21.719** data-protection compliance in mind. Currently serving real users in beta.
 `FastAPI` `Next.js 14` `PostgreSQL` `ChromaDB` `spaCy` `Groq` `Anthropic` `OpenAI` `Docker` `Vercel` `Railway`
