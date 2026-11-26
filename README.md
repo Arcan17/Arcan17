@@ -97,12 +97,6 @@ End-to-end ETL for Chilean property listings. Scraping with anti-bot fingerprint
 
 ---
 
-### 🔔 [Crypto Whale Tracker](https://github.com/Arcan17/crypto-whale-tracker)
-Real-time Ethereum on-chain intelligence pipeline. Streams pending transactions via WebSocket, detects whale movements, labels known exchange/DeFi wallets and sends instant Telegram alerts.
-`Python` `Web3.py` `FastAPI` `PostgreSQL` `asyncio` `Docker` — **30 tests**
-
----
-
 ## 📊 GitHub Stats
 
 <p align="left">
