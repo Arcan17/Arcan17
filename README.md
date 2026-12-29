@@ -1,41 +1,70 @@
-# Hi, I'm Bastian Altamirano 👋
+<picture><source media="(max-width: 1011px)" srcset="assets/banner-small.webp"><img src="assets/banner.webp" width="846" alt="Bastian Altamirano. Software Engineer, Applied AI and Automation. AI agents, MCP, Python and TypeScript. Behind the name, real screens of Recadora and ARCAN Hub with fictional data."></picture>
 
-### Software Engineer | Applied AI & Automation
+### Building software, automating workflows, integrating AI.
 
-I build software that connects AI agents, business workflows and existing systems. My focus is on practical solutions, automated testing, security and maintainability — from APIs and interfaces to deployment.
+I take products from the first idea to a tested release: interface, API, database, integrations and deployment. Based in Viña del Mar, Chile.
 
-**Python · TypeScript · AI Agents · MCP · RAG · Automation**
+**[Contact me on LinkedIn](https://www.linkedin.com/in/bastian-altamirano/)** &nbsp;·&nbsp; [All repositories](https://github.com/Arcan17?tab=repositories)
 
-📍 Viña del Mar / Valparaíso, Chile · Open to remote roles and local hybrid opportunities
+## Products
 
-[LinkedIn](https://linkedin.com/in/bastian-altamirano) · [GitHub projects](https://github.com/Arcan17?tab=repositories)
+<a href="https://github.com/Arcan17/Arcan17/blob/main/work/recadora.md"><picture><source media="(max-width: 1011px)" srcset="assets/recadora-small.webp"><img src="assets/recadora.webp" width="846" alt="Recadora: a shop chat showing an order summary with a Confirm button. Fictional shop. Next to it, the owner panel on desktop and phone."></picture></a>
 
-## Featured projects
+**[See how Recadora works](https://github.com/Arcan17/Arcan17/blob/main/work/recadora.md)**. Private code. No customers yet; WhatsApp, Instagram and Shopify are simulated.
 
-| Project | What it demonstrates |
+<a href="https://github.com/Arcan17/Arcan17/blob/main/work/arcan-hub.md"><img src="assets/arcan-hub.webp" width="415" alt="ARCAN Hub: application pipeline and the week ahead. Synthetic data."></a>
+<a href="https://github.com/Arcan17/evalgate"><img src="assets/evalgate.webp" width="415" alt="EvalGate: terminal output of a failed gate after an agent issued a refund without approval."></a>
+<a href="https://github.com/Arcan17/ai-company-os-showcase"><img src="assets/ai-company-os.webp" width="415" alt="AI Company OS: a quote waiting for the owner to approve or reject it. Fictional company."></a>
+<a href="https://github.com/Arcan17/integrationops"><img src="assets/integrationops.webp" width="415" alt="IntegrationOps: job list with one success and one failure after retries."></a>
+
+## How I design systems you can rely on
+
+<picture><source media="(max-width: 1011px)" srcset="assets/system-small.webp"><img src="assets/system.webp" width="846" alt="How a request moves through my systems: integrate, process, validate, authorize, approve, run. Rejected work goes back, low-risk work can skip the approval, and every step is written to an audit log."></picture>
+
+| Step | Where you can see it |
 | --- | --- |
-| **Recadora** | AI-powered customer service and business workflow application. Release candidate with tested Docker installation and simulated store workflows; final evaluation pending. Private project. |
-| **ARCAN Hub** | Private opportunity management application with API integrations, versioned updates, audit trails and a deployed private instance. |
-| [EvalGate](https://github.com/Arcan17/evalgate) | Open-source regression testing for AI agents, deterministic checks, versioned baselines and CI gates. |
-| [AI Company OS](https://github.com/Arcan17/ai-company-os-showcase) · [Case study](https://arcan17.github.io/ai-company-os-showcase/) | Multi-agent workflow prototype with scoped permissions, human approval, audit trails and tenant isolation. Local demonstration with simulated channels and fictitious data. |
-| [DocuSeguro](https://docuseguro.cl) | Document AI application combining retrieval, citations, access controls and privacy safeguards. |
-| [AI Connect — issue #1523](https://github.com/tensorpass/aiconnect/issues/1523) · [PR #1414 discussion](https://github.com/tensorpass/aiconnect/pull/1414#issuecomment-8084466179) | External open-source collaboration: reproducible MCP interoperability bug report and peer review. The issue is open; no merged fix is claimed. |
+| **Integrate and process** | [IntegrationOps](https://github.com/Arcan17/integrationops): file imports, background jobs, signed webhooks |
+| **Validate** | [EvalGate](https://github.com/Arcan17/evalgate): deterministic checks that stop a worse agent in CI |
+| **Authorize and audit** | [ARCAN Hub](https://github.com/Arcan17/Arcan17/blob/main/work/arcan-hub.md): credentials per agent and a history of changes |
+| **Approve** | [AI Company OS](https://github.com/Arcan17/ai-company-os-showcase), [AgentForge](https://github.com/Arcan17/agentforge), [AgentDesk AI](https://github.com/Arcan17/agentdesk-ai): a person decides |
+| **Run once** | [Recadora](https://github.com/Arcan17/Arcan17/blob/main/work/recadora.md): a repeated message is recorded one time |
 
-## Technical focus
+## State and evidence
 
-- **Software engineering:** Python, TypeScript, FastAPI, REST APIs, Next.js, PostgreSQL, SQLAlchemy.
-- **Applied AI:** LLM integration, RAG, LangGraph, MCP, tool calling, human-in-the-loop workflows.
-- **Automation and integrations:** asynchronous jobs, webhooks, Redis, Celery, data pipelines.
-- **Quality and operations:** pytest, GitHub Actions, Docker, Linux, regression testing, access control and auditability.
+- **[Recadora](https://github.com/Arcan17/Arcan17/blob/main/work/recadora.md)**, release candidate. Installs from a container and passes a 60-step shop test. The final AI evaluation is still pending.
+- **[ARCAN Hub](https://github.com/Arcan17/Arcan17/blob/main/work/arcan-hub.md)**, in private use. Runs on my own server, for my own job search.
+- **[EvalGate](https://github.com/Arcan17/evalgate)**, open source. 171 tests, public CI, two-minute quickstart.
+- **[AI Company OS](https://github.com/Arcan17/ai-company-os-showcase)**, local prototype. 926 tests and a [case study](https://arcan17.github.io/ai-company-os-showcase/).
+- **[IntegrationOps](https://github.com/Arcan17/integrationops)**, open source. 100+ tests, runs with Docker Compose.
 
-## Additional projects
+[DocuSeguro](https://docuseguro.cl), document search with privacy filters. The site is online; the application is paused while I rebuild it.
 
-[AgentForge](https://github.com/Arcan17/agentforge) · [IntegrationOps](https://github.com/Arcan17/integrationops) · [AgentDesk AI](https://github.com/Arcan17/agentdesk-ai) · [TalentTrust AI](https://github.com/Arcan17/talenttrust-ai) · [JobOps AI](https://github.com/Arcan17/jobops-ai) · [Real Estate ETL](https://github.com/Arcan17/real-estate-etl) · [Legal launch review](https://github.com/Arcan17/legal-launch-review)
+## How I work with AI
 
-I value small, understandable changes backed by reproducible evidence, and enjoy collaborating on open-source software.
+I build with coding agents, mainly Claude Code. They write most of the code. I am responsible for what gets built and whether it is good enough.
 
-## Let's work together
+- **I decide:** the problem, the requirements, the design, and the limits and permissions.
+- **I direct:** I split the work into stages, give the agents context and correct their course.
+- **I verify:** I accept or reject each stage with tests, real runs and, on larger projects, a second agent as reviewer.
 
-Open to remote software engineering roles, applied AI, automation and systems integration, as well as freelance projects. Local hybrid opportunities in Viña del Mar / Valparaíso are also welcome.
+Most commits in EvalGate, AI Company OS, AgentForge and AgentDesk AI name the assistant as co-author.
 
-[Connect on LinkedIn](https://linkedin.com/in/bastian-altamirano)
+## What I work with
+
+- **Products and APIs:** Python, FastAPI, TypeScript, Next.js, React, PostgreSQL, SQLAlchemy
+- **Agents and LLMs:** MCP, LangGraph, RAG, tool calling, human approval, evaluation
+- **Automation and integrations:** Celery, Redis, signed webhooks, data pipelines, Telegram
+- **Quality and operations:** pytest, Playwright, GitHub Actions, Docker, Linux, access control, audit logs
+
+## Open source: AI Connect by TensorPass
+
+- Reported [a false pass in `mcp-check`](https://github.com/tensorpass/aiconnect/issues/1523): an empty result from a typed Python tool was read as a success. Open.
+- Reviewed [a fix for the same checker](https://github.com/tensorpass/aiconnect/pull/1414#issuecomment-8084466179) at the author's request, running the full test suite on the branch and on its merge with main.
+
+No pull request of mine has been merged there yet.
+
+## Work with me
+
+I am looking for **remote software engineering roles** in applied AI, automation or integrations, and I take on **freelance projects**. Hybrid also works around Viña del Mar and Valparaíso, Chile.
+
+**[Write to me on LinkedIn](https://www.linkedin.com/in/bastian-altamirano/)**
