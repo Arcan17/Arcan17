@@ -12,6 +12,10 @@ I take products from the first idea to a tested release: interface, API, databas
 
 **[See how Recadora works](https://github.com/Arcan17/Arcan17/blob/main/work/recadora.md)**. Private code. No customers yet; WhatsApp, Instagram and Shopify are simulated.
 
+<a href="https://arcan17.github.io/contraprueba-showcase/"><picture><source media="(max-width: 1011px)" srcset="assets/contraprueba-small.webp"><img src="assets/contraprueba.webp" width="846" alt="Contraprueba: a purchase order whose reply was lost, followed step by step until another account finds it in the ERP. Fictitious data."></picture></a>
+
+**[Watch Contraprueba and try it](https://arcan17.github.io/contraprueba-showcase/)**. Private code. A laboratory with fictitious data, not used by any company.
+
 <a href="https://github.com/Arcan17/Arcan17/blob/main/work/arcan-hub.md"><img src="assets/arcan-hub.webp" width="415" alt="ARCAN Hub: application pipeline and the week ahead. Synthetic data."></a>
 <a href="https://github.com/Arcan17/evalgate"><img src="assets/evalgate.webp" width="415" alt="EvalGate: terminal output of a failed gate after an agent issued a refund without approval."></a>
 <a href="https://github.com/Arcan17/ai-company-os-showcase"><img src="assets/ai-company-os.webp" width="415" alt="AI Company OS: a quote waiting for the owner to approve or reject it. Fictional company."></a>
@@ -27,12 +31,13 @@ I take products from the first idea to a tested release: interface, API, databas
 | **Validate** | [EvalGate](https://github.com/Arcan17/evalgate): deterministic checks that stop a worse agent in CI |
 | **Authorize and audit** | [ARCAN Hub](https://github.com/Arcan17/Arcan17/blob/main/work/arcan-hub.md): credentials per agent and a history of changes |
 | **Approve** | [AI Company OS](https://github.com/Arcan17/ai-company-os-showcase), [AgentForge](https://github.com/Arcan17/agentforge), [AgentDesk AI](https://github.com/Arcan17/agentdesk-ai): a person decides |
-| **Run once** | [Recadora](https://github.com/Arcan17/Arcan17/blob/main/work/recadora.md): a repeated message is recorded one time |
+| **Run once** | [Recadora](https://github.com/Arcan17/Arcan17/blob/main/work/recadora.md): a repeated message is recorded one time. [Contraprueba](https://github.com/Arcan17/contraprueba-showcase): a purchase is never sent again before checking the ERP |
 
 ## State and evidence
 
 - **[Recadora](https://github.com/Arcan17/Arcan17/blob/main/work/recadora.md)**, release candidate. Installs from a container and passes a 60-step shop test. The final AI evaluation is still pending.
 - **[ARCAN Hub](https://github.com/Arcan17/Arcan17/blob/main/work/arcan-hub.md)**, in private use. Runs on my own server, for my own job search.
+- **[Contraprueba](https://github.com/Arcan17/contraprueba-showcase)**, laboratory version 1.0. 45 of 45 test orders correct against real ERPNext and Flowable, 39 with a provoked failure. Nobody outside the project has used it yet.
 - **[EvalGate](https://github.com/Arcan17/evalgate)**, open source. 171 tests, public CI, two-minute quickstart.
 - **[AI Company OS](https://github.com/Arcan17/ai-company-os-showcase)**, local prototype. 926 tests and a [case study](https://arcan17.github.io/ai-company-os-showcase/).
 - **[IntegrationOps](https://github.com/Arcan17/integrationops)**, open source. 100+ tests, runs with Docker Compose.
